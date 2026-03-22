@@ -1,4 +1,4 @@
-# mpv-SuperRes-Cycle
+# mpv-SuperRes
 
 A versatile **mpv** Lua script that allows you to cycle through multiple AI upscaling and restoration shader chains with a single keypress. It manages GPU compilation lag automatically to ensure a smooth viewing experience.
 
@@ -116,7 +116,3 @@ export __GL_SHADER_DISK_CACHE_SIZE=1073741824 # 1GB
 ## 📜 License
 
 MIT
-
-```
-
-```
