@@ -1,4 +1,3 @@
-````markdown
 # mpv-SuperRes-Cycle
 
 A versatile **mpv** Lua script that allows you to cycle through multiple AI upscaling and restoration shader chains with a single keypress. It manages GPU compilation lag automatically to ensure a smooth viewing experience.
@@ -28,7 +27,6 @@ Ensure your `~/.config/mpv/shaders/` directory is organized as follows for the s
     ├── ArtCNN/
     └── RAVU/
 ```
-````
 
 ### 2. Configure Your Keybind
 
